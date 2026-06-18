@@ -1,0 +1,129 @@
+BLOCKYVIEW LICENSE
+==================
+
+Copyright (c) 2026 Freddy Brito
+
+This is not an Open Source license. It grants broad rights for personal and
+educational use, but requires a commercial license for business use.
+
+TERMS AND CONDITIONS
+====================
+
+1. DEFINITIONS
+--------------
+
+"Software" means the BlockyView source code, binaries, and all associated
+files distributed under this license.
+
+"Author" means Freddy Brito.
+
+"Commercial Use" means any use of the Software primarily intended for or
+directed toward commercial advantage or monetary compensation, including
+but not limited to:
+
+  a) Use within a company, business, or organization of any size, whether
+     for-profit or non-profit, as part of internal tooling, client-facing
+     products, or services offered to third parties.
+
+  b) Use that generates revenue, reduces costs, or provides any business
+     advantage, even if the Software itself is not sold.
+
+  c) Integration into proprietary software, SaaS platforms, or closed-source
+     products.
+
+"Non-Commercial Use" means personal, educational, hobby, or open-source
+project use where the Software is not used to generate commercial advantage
+or revenue.
+
+2. NON-COMMERCIAL LICENSE (FREE)
+---------------------------------
+
+Subject to the terms of this license, the Author grants you a worldwide,
+royalty-free, non-exclusive, non-transferable license to:
+
+  a) Use, copy, modify, and distribute the Software.
+
+  b) Create derivative works.
+
+  c) Sublicense to individuals for Non-Commercial Use.
+
+This license applies ONLY to Non-Commercial Use as defined in Section 1.
+
+3. COMMERCIAL LICENSE (PAID)
+-----------------------------
+
+Any Commercial Use of the Software requires a separate commercial license
+obtained directly from the Author.
+
+To obtain a commercial license, contact:
+
+  Email: [your-email-here]
+
+Commercial use without a valid license is strictly prohibited and constitutes
+copyright infringement.
+
+4. REDISTRIBUTION
+-----------------
+
+When redistributing the Software (modified or unmodified), you must:
+
+  a) Include this license file in its entirety.
+
+  b) Retain all copyright notices and attribution.
+
+  c) Clearly indicate that the Software is licensed under this BlockyView
+     License, not an Open Source license.
+
+  d) Not imply endorsement by the Author.
+
+5. CONTRIBUTIONS
+----------------
+
+Any contribution to the Software (pull request, patch, or other submission)
+is licensed under the same terms as this license. Contributors retain
+copyright to their contributions.
+
+6. WARRANTIES AND LIABILITY
+---------------------------
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+7. TERMINATION
+--------------
+
+This license terminates automatically if you breach any of its terms. Upon
+termination, you must cease all use and distribution of the Software and
+destroy all copies in your possession.
+
+8. GOVERNING LAW
+----------------
+
+This license shall be governed by and construed in accordance with the laws
+of Argentina, without regard to its conflict of laws provisions.
+
+9. ENTIRE AGREEMENT
+-------------------
+
+This license constitutes the entire agreement between the Author and you
+regarding the Software and supersedes all prior agreements.
+
+If you have questions about licensing, contact the Author at the email above.
+
+---
+
+SUMMARY
+-------
+
+  ✓ Personal use:          FREE
+  ✓ Educational use:       FREE
+  ✓ Open-source projects:  FREE (under this license)
+  ✓ Modification:          FREE (under this license)
+  ✗ Commercial use:        PAID LICENSE REQUIRED
+  ✗ SaaS / internal tools: PAID LICENSE REQUIRED
