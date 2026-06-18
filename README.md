@@ -4,7 +4,7 @@ A real-time, read-only blockchain transaction visualizer for local Anvil nodes (
 
 BlockyView connects to your local Anvil instance via WebSocket (with automatic HTTP polling fallback), ingests blocks and transactions in real time, and presents them through five interactive views — Dashboard, Block Explorer, Transaction Table, Address Relationship Graph, and Gas Metrics.
 
-![License](https://img.shields.io/badge/license-BSL--1.1--Free--Personal-blue)
+![License](https://img.shields.io/badge/license-BSL--1.1-blue)
 
 ## Features
 
@@ -105,10 +105,21 @@ blockyview/
 
 ## License
 
-This project uses a **custom source-available license** — see [LICENSE](./LICENSE) for full terms.
+This project uses the **Business Source License 1.1 (BSL 1.1)** — see [LICENSE](./LICENSE) for full terms.
 
-- **Personal / educational / open-source project use** — free
-- **Commercial use** — requires a paid license from the author
+| Use Case | License |
+|----------|---------|
+| Personal / hobby | Free |
+| Educational | Free |
+| Open-source projects | Free |
+| Small business (< 10 employees) | Free |
+| SaaS / hosted service | Paid commercial license |
+| Competitive products | Paid commercial license |
+| Enterprise (> 10 employees) | Paid commercial license |
+
+**After 2030**, the license automatically converts to **Apache 2.0** — fully open source with no restrictions.
+
+To obtain a commercial license, contact: **[your-email-here]**
 
 ## Author
 
