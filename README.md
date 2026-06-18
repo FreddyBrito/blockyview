@@ -119,7 +119,7 @@ This project uses the **Business Source License 1.1 (BSL 1.1)** — see [LICENSE
 
 **After 2030**, the license automatically converts to **Apache 2.0** — fully open source with no restrictions.
 
-To obtain a commercial license, contact: **[your-email-here]**
+To obtain a commercial license, contact: **freddybrito1@gmail.com**
 
 ## Author
 
